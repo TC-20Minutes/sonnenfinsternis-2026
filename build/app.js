@@ -422,7 +422,7 @@
 
   // ---------------- orientation (follow) ----------------
   function targetYaw(lon) { return (-90 - lon) * DEG; }
-  function targetTilt(lat) { return Math.max(-0.2, Math.min(1.2, lat * DEG * 0.62)); }
+  function targetTilt(lat) { return Math.max(-0.1, Math.min(1.4, lat * DEG * 0.92)); }
 
   function loop(now) {
     state.frames++;
