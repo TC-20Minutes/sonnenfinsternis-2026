@@ -2,11 +2,26 @@
 
 Selbstenthaltendes 3D-Widget (eine einzige HTML-Datei) der totalen Sonnenfinsternis
 vom 12. August 2026. Zeigt den Kernschatten des Mondes, wie er über Grönland, Island
-und Nordspanien zieht. Auto-Play mit Zeitregler; Erde per Maus/Touch drehbar.
+und Nordspanien zieht. Automatische, kinematische Verfolgung mit Zeitregler und
+Auto-Loop.
+
+## Live & Einbetten
+
+**Live:** https://tc-20minutes.github.io/sonnenfinsternis-2026/
+
+```html
+<iframe src="https://tc-20minutes.github.io/sonnenfinsternis-2026/"
+        width="100%" height="640" style="border:0;max-width:100%"
+        loading="lazy" title="Sonnenfinsternis 12. August 2026"></iframe>
+```
 
 ## Deliverable
-- **`sonnenfinsternis-2026.html`** — die fertige, einzeln einbettbare Datei (~2,7 MB).
-  Keine externen Requests, kein CDN, keine Server-Abhängigkeit.
+- **`sonnenfinsternis-2026.html`** / **`index.html`** — die fertige, einzeln
+  einbettbare Datei (~2,7 MB). Keine externen Requests, kein CDN, keine
+  Server-Abhängigkeit.
+- Die interne 20-Minuten-Design-System-Mappe (`20Min_Skill/`) ist **nicht** Teil
+  dieses Repos (proprietär, „internal use only"). Die benötigten Assets (Matter-Web-
+  Subset, Logo) sind in der HTML-Datei eingebettet.
 
 ### Features
 - 3D-Erde mit **4K-Tag-Textur**, **Nachtlichtern** und **Wolkenschicht**. Gleichmässig
