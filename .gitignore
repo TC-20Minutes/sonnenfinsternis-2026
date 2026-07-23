@@ -1,0 +1,7 @@
+# Proprietary 20 Minuten design-system kit — internal use only, do NOT publish
+20Min_Skill/
+
+# OS / misc
+.DS_Store
+**/.DS_Store
+build/assets/.threever
